@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#E31836">
+  <title>Integritetspolicy – Training Player Pro</title>
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="brand" href="../">
+      <img src="../assets/logo.png" alt="TP">
+      <span>
+        <strong>Training Player Pro</strong>
+        <small>LiMi Equus AB</small>
+      </span>
+    </a>
+    <nav aria-label="Navigation"><a href="../privacy/">Integritet</a><a href="../support/">Support</a><a href="../terms/">Villkor</a><a href="../beta/">Beta</a></nav>
+  </div>
+</header>
+<main class="container document">
+  <div class="eyebrow">Training Player Pro</div>
+  <h1>Integritetspolicy</h1>
+
+<p><a href="en/">Read in English</a></p>
+<p>Version 1.0 – 29 november 2026</p>
+
+<p>Training Player Pro utvecklas av LiMi Equus AB.
+Vår grundprincip är att du ska ha kontroll över din
+träningsdata. Vi arbetar enligt principerna Local First,
+Privacy by Design och dataminimering.</p>
+
+<h2>1. Personuppgiftsansvarig</h2>
+<p>LiMi Equus AB, Sverige, är personuppgiftsansvarig
+för den behandling av personuppgifter som bolaget
+bestämmer ändamål och medel för inom Training Player Pro.</p>
+<p>Kontakt: <a href="mailto:info@limi.nu">info@limi.nu</a>.</p>
+
+<h2>2. Lokal lagring på din telefon</h2>
+<p>Du behöver inte skapa ett användarkonto hos oss
+för att använda appens grundläggande träningsfunktioner.</p>
+<p>Appen kan behandla och spara följande information
+lokalt på din telefon:</p>
+<ul>
+  <li>Träningshistorik och träningspass.</li>
+  <li>Träningstid och tidsstämplar.</li>
+  <li>Puls, effekt, kadens, hastighet och distans.</li>
+  <li>Övriga träningsvärden som stöds av ansluten utrustning.</li>
+  <li>Användarprofil, personliga träningsinställningar
+      och appinställningar.</li>
+  <li>Status för genomförda exporter.</li>
+</ul>
+<p>Informationen används för att visa träningsvärden,
+registrera träningspass och möjliggöra passanalys.
+LiMi Equus AB lagrar inte din personliga träningshistorik
+i någon central träningsdatabas.</p>
+<p>Vissa träningsvärden, exempelvis puls, kan utgöra
+hälsorelaterade personuppgifter. Sådana uppgifter
+behandlas för de träningsfunktioner du själv väljer
+att använda.</p>
+
+<h2>3. Bluetooth och träningsutrustning</h2>
+<p>Appen använder Bluetooth för att hitta och ansluta
+till kompatibel träningsutrustning och pulsmätare.
+Utrustningens identifierare och mätvärden behandlas
+för att möjliggöra anslutning och träning.</p>
+<p>Du kan hantera appens Bluetooth-behörighet
+i telefonens systeminställningar.</p>
+<p>Appen använder inte GPS för att registrera
+dina träningspass.</p>
+
+<h2>4. Anslutning till Training Player</h2>
+<p>Du kan ansluta till instruktörsledda pass på
+träningsanläggningar som använder Training Player.</p>
+<p>Appen hämtar information om tillgängliga pass,
+passupplägg, intensitetszoner och aktuell passstatus
+via vår serverinfrastruktur.</p>
+<p>Dina personliga träningsvärden skickas inte till
+Training Player genom denna funktion.</p>
+<p>Nätverkskommunikationen kan medföra behandling
+av tekniska anslutningsuppgifter, exempelvis IP-adress,
+tidpunkt och information om nätverksanrop.</p>
+
+<h2>5. Valfri Strava-integration</h2>
+<p>Du kan välja att ansluta ditt Strava-konto och
+exportera genomförda träningspass till Strava.
+Integrationen är frivillig och krävs inte för
+appens grundläggande funktioner.</p>
+<p>För att möjliggöra en säker anslutning används
+en autentiseringstjänst som drivs via Supabase.
+Tjänsten behandlar bland annat auktoriseringskoder,
+åtkomsttoken, förnyelsetoken och tekniska
+säkerhetsuppgifter i samband med anslutningen.</p>
+<p>Åtkomsttoken och förnyelsetoken sparas i
+telefonens skyddade nyckelhantering, iOS Keychain.
+De lagras inte avsiktligt permanent i vår serverdatabas.</p>
+<p>När du väljer att exportera ett träningspass
+överförs träningsfilen direkt från telefonen till Strava.
+Filen kan innehålla träningsvärden, inklusive puls,
+samt tidpunkter och information om aktiviteten.</p>
+<p>Strava behandlar den mottagna informationen
+enligt sina egna villkor och sin egen
+<a href="https://www.strava.com/legal/privacy">integritetspolicy</a>.</p>
+<p>Strava kan även samla in information om
+användningen av integrationen och dess API,
+inklusive tekniska uppgifter och information
+om anslutna konton och aktiviteter.</p>
+<p>Appen sparar lokalt information om exportstatus
+och identifierare för uppladdningar och
+exporterade Strava-aktiviteter. Informationen
+används för att följa exportens status,
+undvika dubbla exporter och visa länkar
+till genomförda exporter.</p>
+<p>Du kan koppla från Strava i appens inställningar.
+Detta raderar inte aktiviteter som redan har
+exporterats till Strava. Sådana aktiviteter
+hanteras i ditt Strava-konto.</p>
+
+<h2>6. Aktivering och teknisk säkerhet</h2>
+<p>För att skydda Strava-integrationen mot obehörig
+användning kan en aktiveringskod krävas.</p>
+<p>Appen skapar en slumpmässig installationsnyckel.
+En kryptografiskt hashad representation av denna
+nyckel lagras i vår serverdatabas tillsammans
+med aktiveringsstatus och relevanta tidpunkter.</p>
+<p>Vi använder även tidsbegränsade säkerhetsidentifierare
+och uppgifter för begränsning av anropsfrekvens.
+Syftet är att förhindra missbruk och obehöriga anrop.</p>
+<p>Installationsidentifieraren är inte avsedd att
+identifiera dig med namn eller e-postadress.
+Den kan dock utgöra en pseudonymiserad personuppgift.</p>
+
+<h2>7. FIT-export</h2>
+<p>Du kan själv välja att exportera träningspass
+som FIT-filer. När du delar eller sparar en fil
+bestämmer du vilken tjänst eller mottagare
+som ska få tillgång till den.</p>
+<p>Exporterade filer kan innehålla hälsorelaterade
+träningsvärden. Hantera därför filerna med omsorg.</p>
+
+<h2>8. Driftleverantörer och tekniska loggar</h2>
+<p>Vi använder Supabase för serverinfrastruktur,
+distribution av träningspass och autentisering
+för Strava-integrationen.</p>
+<p>Vår huvudsakliga databasregion är inom EU,
+i Irland. Driftleverantörer kan behandla tekniska
+anslutningsuppgifter och loggar för att tillhandahålla,
+skydda och felsöka tjänsterna.</p>
+<p>Sådana uppgifter kan exempelvis omfatta IP-adress,
+tidpunkt, klientinformation, anropsinformation
+och teknisk status.</p>
+<p>Denna webbplats tillhandahålls via GitHub Pages.
+GitHub loggar och lagrar besökares IP-adresser
+av säkerhetsskäl. GitHub kan även behandla andra
+tekniska besöksuppgifter för drift och säkerhet.
+Se <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubs integritetspolicy</a>.</p>
+<p>Webbplatsen använder inga egna analys- eller
+annonsskript och sätter inga egna cookies.</p>
+
+<h2>Betatestning och återkoppling</h2>
+<p>Under betatestning via Apple TestFlight
+kan Apple tillhandahålla information om
+installationer, användning, tekniska fel
+och kraschrapporter till LiMi Equus AB.</p>
+<p>Om du lämnar återkoppling via TestFlight
+eller kontaktar oss via e-post kan vi behandla
+kontaktuppgifter, meddelanden, skärmbilder
+och teknisk information som du lämnar.</p>
+<p>Informationen används för support,
+felsökning och förbättring av appen.
+Undvik att skicka känsliga personuppgifter
+som inte behövs för ärendet.</p>
+<p>Apples behandling av personuppgifter
+beskrivs i <a href="https://www.apple.com/legal/privacy/">Apples integritetspolicy</a>.</p>
+
+<h2>9. Ändamål och rättslig grund</h2>
+<p>Personuppgifter behandlas för att tillhandahålla
+de funktioner du väljer att använda, skydda tjänsten,
+hantera support och uppfylla rättsliga skyldigheter.</p>
+<ul>
+  <li>Fullgörande av avtal eller tillhandahållande
+      av efterfrågade tjänster enligt artikel 6.1 b GDPR.</li>
+  <li>Berättigat intresse av säker drift, skydd mot
+      missbruk och teknisk support enligt artikel 6.1 f GDPR.</li>
+  <li>Rättslig förpliktelse enligt artikel 6.1 c GDPR,
+      när sådan behandling krävs enligt lag.</li>
+  <li>Samtycke enligt artikel 6.1 a GDPR när
+      behandlingen grundas på samtycke.</li>
+</ul>
+<p>I den mån behandling av hälsouppgifter omfattas
+av artikel 9 GDPR krävs även en tillämplig grund
+enligt den artikeln, exempelvis uttryckligt samtycke.
+Ett samtycke kan återkallas utan att tidigare
+laglig behandling påverkas.</p>
+
+<h2>10. Lagringstid och radering</h2>
+<p>Din lokala träningshistorik sparas tills du
+väljer att radera den eller tar bort appens lokala data.</p>
+<p>Oanvända aktiveringskoder är normalt giltiga
+i 90 dagar. Utgångna koder och förbrukade koder
+rensas automatiskt enligt våra gallringsrutiner.
+Förbrukade koder rensas vid schemalagd körning
+efter minst 24 timmar.</p>
+<p>Tidsbegränsade säkerhetsidentifierare och uppgifter
+för begränsning av anropsfrekvens rensas automatiskt
+efter utgången giltighetstid.</p>
+<p>Hashade installationsidentifierare sparas för
+att hantera aktivering och säkerhet. Det finns
+för närvarande ingen fast automatisk gallringstid
+för dessa identifierare. Du kan kontakta oss
+för att begära radering.</p>
+<p>Tekniska loggar och eventuella säkerhetskopior
+omfattas av driftleverantörernas lagringsrutiner.</p>
+<p>Supportärenden sparas så länge det behövs
+för att hantera ärendet och eventuella
+rättsliga skyldigheter.</p>
+
+<h2>11. Säkerhetskopiering</h2>
+<p>Lokala appdata kan omfattas av Apples
+ordinarie säkerhetskopieringsfunktioner beroende
+på dina systeminställningar.</p>
+<p>Skyddade nycklar i iOS Keychain kan ha andra
+lagrings- och raderingsegenskaper än vanliga appdata.
+Avinstallation ska därför inte betraktas som en
+garanti för att alla identifierare och externa
+kopplingar har raderats.</p>
+<p>Vi erbjuder ingen egen molnsynkronisering
+av din personliga träningshistorik.</p>
+
+<h2>12. Mottagare och internationella överföringar</h2>
+<p>Personuppgifter kan behandlas av våra
+driftleverantörer, av Strava när du använder
+integrationen samt av andra mottagare som
+du själv väljer vid export.</p>
+<p>Även om vår huvudsakliga databas finns inom EU
+kan internationella tjänsteleverantörer behandla
+uppgifter i andra länder.</p>
+<p>När överföringar omfattas av GDPR:s regler om
+tredjelandsöverföringar ska en tillämplig
+överföringsmekanism och erforderliga skyddsåtgärder
+användas. Kontakta oss för information om
+de skyddsåtgärder som gäller för behandlingen.</p>
+
+<h2>13. Reklam och spårning</h2>
+<p>Training Player Pro innehåller ingen reklam
+eller avsiktlig spårning för riktad annonsering.
+Vi säljer inte dina personuppgifter.</p>
+
+<h2>14. Dina rättigheter</h2>
+<p>Enligt GDPR kan du, beroende på omständigheterna,
+ha rätt att:</p>
+<ul>
+  <li>Få tillgång till dina personuppgifter.</li>
+  <li>Begära rättelse eller radering.</li>
+  <li>Begära begränsning av behandling.</li>
+  <li>Invända mot behandling.</li>
+  <li>Begära dataportabilitet.</li>
+  <li>Återkalla ett lämnat samtycke.</li>
+</ul>
+<p>Du kan hantera din lokala träningshistorik
+direkt i appen. FIT-export ger dig möjlighet
+att ta med dina träningspass till andra tjänster.</p>
+<p>Kontakta <a href="mailto:info@limi.nu">info@limi.nu</a>
+för att utöva dina rättigheter avseende
+uppgifter som vi behandlar.</p>
+<p>Du har även rätt att lämna klagomål till
+<a href="https://www.imy.se/">Integritetsskyddsmyndigheten (IMY)</a>.</p>
+
+<h2>15. Barn och ungdomar</h2>
+<p>Appen är inte särskilt riktad till barn.
+Användare under tillämplig åldersgräns ska ha
+vårdnadshavares godkännande där det krävs.
+Externa tjänster kan ha egna åldersgränser.</p>
+
+<h2>16. Ändringar av integritetspolicyn</h2>
+<p>Integritetspolicyn kan uppdateras när appens
+funktioner eller datahantering förändras.
+Den aktuella versionen publiceras på denna webbplats.</p>
+
+<h2>17. Kontakt</h2>
+<p>LiMi Equus AB, Sverige<br>
+<a href="mailto:info@limi.nu">info@limi.nu</a></p>
+
+</main>
+<footer>
+  <div class="container">
+    <nav><a href="../privacy/">Integritet</a><a href="../support/">Support</a><a href="../terms/">Villkor</a><a href="../beta/">Beta</a></nav>
+    <p><a href="mailto:info@limi.nu">info@limi.nu</a></p>
+    <p>&copy; 2026 LiMi Equus AB. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
